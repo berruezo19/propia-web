@@ -99,7 +99,7 @@ input[readonly]{background:var(--soft);color:var(--muted)}
 .pdf-export{width:703px;background:#fff}
 .doc--pdf{box-shadow:none!important;border-radius:0;padding:0!important;max-height:none!important;overflow:visible!important;font-size:9.4pt!important;line-height:1.45;display:block!important}
 .doc--pdf .doc__price strong,.doc--pdf .grad{background:none!important;color:#b23fd0!important;-webkit-text-fill-color:#b23fd0}
-.doc--pdf .doc__head{border-bottom:3px solid #c040d0;border-image:none}
+.doc--pdf .doc__head{border-bottom:3px solid #a73cdd;border-image:none}
 .doc--pdf .doc__head{padding-bottom:.7rem;margin-bottom:1rem}
 .doc--pdf p{margin-bottom:.4rem}
 .doc--pdf .doc__prop{padding:.6rem .9rem;margin:.6rem 0}

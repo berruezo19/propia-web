@@ -1,9 +1,10 @@
 /* ============ PROPIA · estilos ============ */
 :root{
-  --pink:#ec3f78; --purple:#a64bf4; --violet:#7c4dff;
-  --grad:linear-gradient(100deg,#ef3e6d 0%,#c040d0 55%,#a64bf4 100%);
-  --ink:#16161d; --text:#3d3d4a; --muted:#7b7b8a; --line:#ebe8ef;
-  --bg:#fff; --soft:#faf7fb; --tint:#fdecf1; --tint-ink:#c0264f;
+  /* Colores de marca: mismos que propiarealestate.es */
+  --pink:#f43e5c; --purple:#a655f7; --violet:#7c4dff;
+  --grad:linear-gradient(135deg,#f43e5c 0%,#a73cdd 50%,#a655f7 100%);
+  --ink:#17171c; --text:#3d3d4a; --muted:#6d6d78; --line:#e4e4e7;
+  --bg:#fff; --soft:#fef5f7; --tint:#fef1f3; --tint-ink:#a6172f;
   --ok:#16a36a; --err:#e0334f;
   --r:16px; --r-sm:10px;
   --shadow:0 1px 2px rgba(20,10,40,.04),0 8px 28px rgba(60,20,90,.07);
@@ -176,7 +177,7 @@ label.check>input{position:absolute;left:0;top:.15em;margin:0}
 .faq p{padding:0 1.5rem 1.3rem;color:var(--muted)}
 
 /* CTA */
-.cta{background:linear-gradient(115deg,#d93fa0 0%,#b146e0 45%,#a64bf4 100%);color:#fff;padding:5.5rem 0;text-align:center}
+.cta{background:var(--grad);color:#fff;padding:5.5rem 0;text-align:center}
 .cta__in{max-width:720px}
 .cta h2{color:#fff;font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:1rem}
 .cta p{opacity:.9;margin-bottom:2rem}
